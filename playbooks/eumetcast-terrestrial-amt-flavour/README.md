@@ -86,7 +86,7 @@ ewc hub deploy eumetcast-terrestrial-amt-flavour \
 * Install [python](https://www.python.org/downloads) (version 3.9 or higher)
 * Install [ansible](https://pypi.org/project/ansible) (version 8.7 or higher)
 * If you plan to configure an existing VM, ensure it meets the minium requirements before proceeding:
-  * VM Image: Ubuntu 22
+  * VM Image: Ubuntu 24 or 22
   * VM Plan: 8 CPU cores, 32GB RAM, 1024GB Disk
     > ⚠️ Make sure the secondary disk is formatted and mounted by following this guide steps from the [EWC Knowledge Base](https://confluence.ecmwf.int/x/WHAEJQ#EWCCloudManagementUIStorageAddavolumetoaninstance-Formatthenewdisk).
   * Network: Private
