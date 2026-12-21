@@ -3,6 +3,13 @@
 All notable changes to this project are documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.14.1](https://github.com/ewcloud/ewc-ansible-playbook-flavours-and-provisioning/compare/1.14.0...1.14.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* Re-introduce Ubuntu 24 support for EUMETCast Terrestrial ([#69](https://github.com/ewcloud/ewc-ansible-playbook-flavours-and-provisioning/issues/69)) ([5ca88fb](https://github.com/ewcloud/ewc-ansible-playbook-flavours-and-provisioning/commit/5ca88fbe12cce1646b25cba491a54a36e8dd64e4))
+
 # [1.14.0](https://github.com/ewcloud/ewc-ansible-playbook-flavours-and-provisioning/compare/1.13.0...1.14.0) (2026-11-11)
 
 
