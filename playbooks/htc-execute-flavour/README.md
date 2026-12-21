@@ -69,7 +69,7 @@ ewc hub deploy htc-execute-flavour
   * VM Image: RockyLinux 8 or 9
   * VM Plan: 8 CPU cores, 64GB RAM, 30GB Disk
   * Network: Private
-  * Security Groups: `htcondor`
+  * Security Groups: `htcondor`, `ssh`
   * Floating IP: Optional (not recommended from a security standpoint)
 
   Otherwise, provision a new VM with above specifications before continuing (see [EWC Getting Started: Provision a VM](https://confluence.ecmwf.int/x/2RvEJg) for details).
