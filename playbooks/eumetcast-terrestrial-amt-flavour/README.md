@@ -71,7 +71,11 @@ ewc login
 
 
 ```bash
-ewc hub deploy eumetcast-terrestrial-amt-flavour
+ewc hub deploy eumetcast-terrestrial-amt-flavour \
+  --flavour-name 8cpu-32gbmem \
+  --root-volume 1024 \
+  --item-inputs tellicast_license_user_name=<redacted> \
+  --item-inputs tellicast_license_user_key=<redacted>
 ```
 
 ### Deploy via native tooling (Ansible)
@@ -83,7 +87,7 @@ ewc hub deploy eumetcast-terrestrial-amt-flavour
 * Install [ansible](https://pypi.org/project/ansible) (version 8.7 or higher)
 * If you plan to configure an existing VM, ensure it meets the minium requirements before proceeding:
   * VM Image: Ubuntu 22
-  * VM Plan: 8 CPU cores, 64GB RAM, 265GB Disk + 1TB Disk (secondary)
+  * VM Plan: 8 CPU cores, 32GB RAM, 1024GB Disk
     > ⚠️ Make sure the secondary disk is formatted and mounted by following this guide steps from the [EWC Knowledge Base](https://confluence.ecmwf.int/x/WHAEJQ#EWCCloudManagementUIStorageAddavolumetoaninstance-Formatthenewdisk).
   * Network: Private
   * Security Groups: `eumetcast`
