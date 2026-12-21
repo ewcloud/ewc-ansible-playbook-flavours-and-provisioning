@@ -3,6 +3,13 @@
 All notable changes to this project are documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.14.2](https://github.com/ewcloud/ewc-ansible-playbook-flavours-and-provisioning/compare/1.14.1...1.14.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* Update HTC Item defaults ([#70](https://github.com/ewcloud/ewc-ansible-playbook-flavours-and-provisioning/issues/70)) ([3663f91](https://github.com/ewcloud/ewc-ansible-playbook-flavours-and-provisioning/commit/3663f91b1033fdd2d468fe42a24d9f431d843609))
+
 ## [1.14.1](https://github.com/ewcloud/ewc-ansible-playbook-flavours-and-provisioning/compare/1.14.0...1.14.1) (2026-12-21)
 
 
